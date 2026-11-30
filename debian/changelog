@@ -1,6 +1,6 @@
 cm4all-qrelay (0.45) unstable; urgency=low
 
-  * 
+  * client: fix busy loop after hangup
 
  --   
 
